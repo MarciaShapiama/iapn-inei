@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T15:51-05:00",
+ "generado": "2026-11-30T16:25-05:00",
  "hoy": "2026-11-30",
  "resumen_estado": {
   "vigente": 9,
@@ -179,8 +179,8 @@
    "version": "RTC (Planetary Computer)",
    "naturaleza": "observado (derivado)",
    "periodo": [
-    "2026-11-02",
-    "2026-11-26"
+    "2026-11-06",
+    "2026-11-30"
    ],
    "dato_mas_reciente": "2026-11-24",
    "tolerancia_dias": 12,
@@ -196,9 +196,6 @@
    "estado": "vigente",
    "archivo": "capa_vivo.geojson",
    "imagenes": [
-    "2026-11-02",
-    "2026-11-03",
-    "2026-11-05",
     "2026-11-06",
     "2026-11-08",
     "2026-11-09",
@@ -212,8 +209,8 @@
     "2026-11-23",
     "2026-11-24"
    ],
-   "imagenes_referencia": 54,
-   "calculado": "2026-11-26T18:25-05:00"
+   "imagenes_referencia": 57,
+   "calculado": "2026-11-30T16:24-05:00"
   },
   {
    "id": "poblacion",
