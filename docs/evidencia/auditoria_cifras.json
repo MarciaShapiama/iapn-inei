@@ -1,5 +1,5 @@
 {
- "calculado": "2026-11-30T16:25-05:00",
+ "calculado": "2026-12-01T00:09-05:00",
  "1_anillos_rp100": {
   "recalculado": {
    "colegios": {
@@ -188,13 +188,13 @@
     "compuesto_evento": "minimo",
     "referencia": [
      "2026-08-01",
-     "2026-11-05"
+     "2026-11-06"
     ],
     "referencia_solapa_evento": false
    },
-   "imagenes": 12,
+   "imagenes": 11,
    "primera_y_ultima_imagen": [
-    "2026-11-06",
+    "2026-11-08",
     "2026-11-24"
    ],
    "top5_distritos_por_km2": [
