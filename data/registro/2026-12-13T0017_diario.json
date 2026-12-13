@@ -1,0 +1,110 @@
+{
+ "perfil": "diario",
+ "inicio": "2026-12-13T00:17-05:00",
+ "fin": "2026-12-13T00:33-05:00",
+ "pasos": [
+  {
+   "paso": "descargar_mar.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 966.2,
+   "salida_final": [
+    "  ncdcOisst21NrtAgg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21NrtAgg_LonPM180.csv?anom%5B(2026-12-11):1:(2026-12-11)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 2",
+    "  ncdcOisst21NrtAgg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21NrtAgg_LonPM180.csv?anom%5B(2026-12-11):1:(2026-12-11)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 3",
+    "  upwell.pfeg. ncdcOisst21NrtAgg_LonPM180 -> HTTP 403: 'Error {\\n    code=403;\\n    message=\"Forbidden: Access Forbidden -- Your IP address is on this ERDDAP\\'s request blacklist.'",
+    "  ncdcOisst21Agg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21Agg_LonPM180.csv?anom%5B(2026-12-11):1:(2026-12-11)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 1",
+    "  ncdcOisst21Agg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21Agg_LonPM180.csv?anom%5B(2026-12-11):1:(2026-12-11)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 2",
+    "  ncdcOisst21Agg_LonPM180 -> HTTPSConnectionPool(host='coastwatch.pfeg.noaa.gov', port=443): Max retries exceeded with url: /erddap/griddap/ncdcOisst21Agg_LonPM180.csv?anom%5B(2026-12-11):1:(2026-12-11)%5D%5B(0.0)%5D%5B(-19.0):2:(1.0)%5D%5B(-86.0):2:(-70.0)%5D (Caused by NewConnectionError(\"HTTPSConnection(host='coastwatch.pfeg.noaa.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")), reintento 3",
+    "  upwell.pfeg. ncdcOisst21Agg_LonPM180 -> HTTP 403: 'Error {\\n    code=403;\\n    message=\"Forbidden: Access Forbidden -- Your IP address is on this ERDDAP\\'s request blacklist.'",
+    "Histórico: 58 días guardados."
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "descargar_indicadores.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 3.5,
+   "salida_final": [
+    "noaa_semanal: 2362 filas",
+    "  icen: 921 filas"
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "descargar_zonas.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 4.3,
+   "salida_final": [
+    "Lluvia: 1036 filas",
+    "Caudal: 756 filas",
+    "  normal de caudal para 27 de 27 ríos",
+    "  normal de lluvia con 30 de 30 años"
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "construir.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 0.9,
+   "salida_final": [
+    "Histórico del mar: 58 días",
+    "  indices.json: 28 KB",
+    "  regiones.json: 20 KB",
+    "  mar.json: 134 KB",
+    "  resumen.json: 0 KB",
+    "  zonas.json: 51 KB"
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "aviso_lluvia.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 2.0,
+   "salida_final": [
+    "aviso: {'extremo': 21, 'fuerte': 18, 'normal': 39} · solo lluvia: {'extremo': 3, 'fuerte': 13, 'normal': 62} · motivo: {'lluvia': 6, 'caudal': 23, 'lluvia y caudal': 10} · caudal: ok {'Chira': ('fuerte', 2279.3, 1387.7), 'Piura': ('extremo', 1547.8, 305.9), 'Tumbes': ('normal', 694.0, 764.2)}"
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "noticias.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 2.2,
+   "salida_final": [
+    "RSS: 176 titulares",
+    "48 eventos (13 verificados); radar: {'detectado': 8, 'no detectado': 8, 'fuera de alcance': 18, 'sin pasada': 0, 'sin radar': 14}"
+   ],
+   "error_final": []
+  },
+  {
+   "paso": "metadatos.py",
+   "codigo": 0,
+   "ok": true,
+   "parcial": false,
+   "segundos": 0.3,
+   "salida_final": [
+    "  vigente        mar                último dato 2026-12-10",
+    "  rezagado       nino12             último dato 2026-12-02",
+    "  rezagado       icen               último dato 2026-09",
+    "  estimado       lluvia             último dato 2026-12-12",
+    "  estimado       caudal             último dato 2026-12-12",
+    "  estimado       indice_provincial  último dato 2026-12-12",
+    "  vigente        vulnerabilidad     último dato 2019-12-31",
+    "Resumen: {'vigente': 8, 'rezagado': 2, 'no disponible': 0, 'estimado': 6}"
+   ],
+   "error_final": []
+  }
+ ],
+ "ok": true,
+ "fallidos": []
+}
