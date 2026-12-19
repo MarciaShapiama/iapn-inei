@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-18T13:15-05:00",
- "hoy": "2026-12-18",
+ "generado": "2026-12-19T12:46-05:00",
+ "hoy": "2026-12-19",
  "fuentes": {
   "noticias": "Google Noticias (RSS), últimos 14 días, titulares con palabras de inundación y «Piura» o «Tumbes»; acumulados en data/eventos/noticias_registro.csv",
   "verificados": "data/eventos/catalogo_verificado.csv (revisión manual del equipo)",
@@ -12,10 +12,40 @@
   "no detectado": 5,
   "fuera de alcance": 19,
   "sin pasada": 0,
-  "sin radar": 21
+  "sin radar": 22
  },
- "n": 53,
+ "n": 54,
  "eventos": [
+  {
+   "id": "n-2026-12-19-ayabaca",
+   "origen": "noticias (automático)",
+   "fecha": "2026-12-19",
+   "fecha_fin": "2026-12-19",
+   "lugar": "Ayabaca",
+   "ubigeo": "200201",
+   "distrito": "Ayabaca",
+   "provincia": "Ayabaca",
+   "departamento": "Piura",
+   "lat": -4.6388,
+   "lon": -79.716,
+   "altura_m": 2722,
+   "precision": "lugar nombrado en la noticia",
+   "tipo": "lluvia urbana",
+   "titulo": "Lluvias continúan causando inundaciones en Piura y Tumbes: Miraflores y Ayabaca registraron precipitaciones extremas",
+   "articulos": [
+    {
+     "titulo": "Lluvias continúan causando inundaciones en Piura y Tumbes: Miraflores y Ayabaca registraron precipitaciones extremas",
+     "medio": "El Regional de Piura",
+     "fecha": "2026-12-19",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNEtlQjQxVktGUkdrZ2dRMGZ5cEFvR2hwMjl0X3dDRVJJUmV3ME9wc2JoekozY0xqZGZJd01EZWFHUVpsMWI5YlNwZG52XzBpMkd2Qk1xNjZzQmtBUUZIejd2NlVXalFiRzQxUTB2TWlqX1F6YjNBSnBtXzgwNW1zVUJzemw2ZXNCWncxazhjV1ozTW1NV0xiR2ZHaFI0VUQ2UFFwRXlrYU9tdFFFbmRkZjBkSDV2NU1DVGxSZGtzN3FMQy1BZHp1R1QwM0ZyYzMwM29hWmtfeUdycFp6ZkhJbVVkOV9ZSkpSSjdjeWl3Q2NXSkJfUnJNZ3F6Z3B0UE5NR2JkeENmUkUyT3lqeF9PTF80aw?oc=5"
+    }
+   ],
+   "radar": {
+    "capa": null,
+    "veredicto": "sin radar",
+    "explicacion": "No hay una capa de radar calculada para esa fecha."
+   }
+  },
   {
    "id": "n-2026-12-17-lagunas",
    "origen": "noticias (automático)",
@@ -60,7 +90,7 @@
    "id": "n-2026-12-16-tumbes",
    "origen": "noticias (automático)",
    "fecha": "2026-12-16",
-   "fecha_fin": "2026-12-18",
+   "fecha_fin": "2026-12-19",
    "lugar": "Tumbes",
    "ubigeo": "240101",
    "distrito": "Tumbes",
@@ -86,6 +116,18 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ3hZN2xDSklnb1ZxUTN0TFhpZlJqRXJRaERuMUxkNVdOSVNrQUlXZ2JudGdQc0hmNk9LNzZfZTJmYVJpdGc4Wkw2Z0NwSEdFMEFjTmxGY1FLWkF3aGFxaV83enpzMUQzMk5DcUZHVXlidEJIalNhOHQxemwzVzZhekJxSzM3cjNPMFRraXVWdWRlMDJYWUtLZkVOQ2h3SWt2dHJHUDMtZUt3am9SbHYyNHZ1ZVNlRzJTREE?oc=5"
     },
     {
+     "titulo": "Tumbes soporta intensa lluvia: calles se inundan y quebradas interrumpen el tránsito",
+     "medio": "La República",
+     "fecha": "2026-12-18",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOTV1RFgxeUlocXRnV0xKeklkYnZheE1rSFhxdkdrYXZZYTkyOVRZQk8xVGJUYkJKWGIzWE5QMzhud29VWjVZWk9ScHBzVG1NbkdvWVpFa3g3ZWd6RXVCNGRpV0ktRzA3eGhaakh1VVQ5V2V5dDA2UDhLYktKNFNxRnVFczNOYkZNem1rMERxQjFFblJvOGs4TWdnOEczM1NrUmVFY2pSUjhVSzVJZ3REajhlb3VjM29LRlZDYmRGdUZKLVhJUHdWblByaWJRUdIB0wFBVV95cUxNaGY0ckszeUlULVhBN0llVC1SN05LdXM1bWdBYXlBT01mcWVCaFJxNTNqS1FpQjdRRjlLb2VnNmFUVUx1MVdtX0gzcVBlWXk4d0Z4d2tmTkx0dHFremQ0Q3dCM1ZVcG1RNWFPcHBnX2txeW5XaFJhUC1fSWk1WE1kSWdZdFczQWNaMWRkMnZpenpQR21QQndscVFicFdEZkFaVnhDSFUtcmU0S1V0Mnlhb3hVMDJCZjRyRHAzQmxncXpXbnhlMmdHcW9WTlR2YzVhZFhF?oc=5"
+    },
+    {
+     "titulo": "Tumbes: torrencial lluvia inunda avenidas,...",
+     "medio": "Panamericana TV",
+     "fecha": "2026-12-18",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDFoUnB3U0hGRVN2ckw4ckI5WndFMVUzTzRMR0FRbHY5ZkE2dFhxUlNzSmhWVGhKWUZsMk1kbFdGZEROd3RNSFhRSENKZWRpSFk4MjB1a2RURzNLLUNqdjdIeFdHZ21tWF9ZUHIzYnNsUjA2R1hqY2lvV1dFcGM0alFiMFRXMTg1Z0FyTkk2UjNtbVRfYnhvdjhEcm9pSHp1b2kxTnM1Q3pscjBhWktFS3RUUnBFUVBIM1ZBN1R1dGNBNWsydy1mYVluRdIB0AFBVV95cUxQN21PRF9yR216TjE5TjRfZFdFU3hjT01ua1BLR2ZRR2JqX3cwWl9SMnNoWlUydlR3am1pWE81U0xNOHNrOVk3bnJFeU12dmdNQUU4U2NZdEloRlJwVFppLWlWdmU2aVg5cHNpNUlrZGo4dnB1cC1mcDVIMG02YTYxS1lYcWhTZHlPOEJSR1dBMmlidDFsUUdjR0VZZ2VwWU4wM1lTRnVQZGFwUnNDTDBuWGtSZm1ZVDdYNWxGVDVlcVlablBNYUlrUjJhQTRLYUhM?oc=5"
+    },
+    {
      "titulo": "Tumbes: Lluvias prolongadas provocan inundaciones en varios sectores",
      "medio": "Gaceta Perú TV",
      "fecha": "2026-12-18",
@@ -98,10 +140,16 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXhFdUVyUk9IdEU3Y1NHOXN0YkxQeVM2RG04dVlpdzdIX2RtcHdkNUwyaEZCVEZMZHlUQjhBU000R19NVWkwWDBGel9xU0dNWF81RFNOY0VpWjNVbzdudGo2OU5nN0lnRWxORlJGTzEwOW1ZQ2RkVHhqMkxqcmhRTUM1VnZmeTBlMnRqYnNPWWR5akNjYUlwb0l3N1dvUVI3OE1qRWhvWTVmOVFEZERSUGNZajc0MXRNc0UwRlR6eGJHZw?oc=5"
     },
     {
-     "titulo": "Tumbes soporta intensa lluvia: calles se inundan y quebradas interrumpen el tránsito",
-     "medio": "La República",
+     "titulo": "Intensas lluvias inundan calles en Tumbes, Perú",
+     "medio": "El Comercio",
      "fecha": "2026-12-18",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOTV1RFgxeUlocXRnV0xKeklkYnZheE1rSFhxdkdrYXZZYTkyOVRZQk8xVGJUYkJKWGIzWE5QMzhud29VWjVZWk9ScHBzVG1NbkdvWVpFa3g3ZWd6RXVCNGRpV0ktRzA3eGhaakh1VVQ5V2V5dDA2UDhLYktKNFNxRnVFczNOYkZNem1rMERxQjFFblJvOGs4TWdnOEczM1NrUmVFY2pSUjhVSzVJZ3REajhlb3VjM29LRlZDYmRGdUZKLVhJUHdWblByaWJRUdIB0wFBVV95cUxNaGY0ckszeUlULVhBN0llVC1SN05LdXM1bWdBYXlBT01mcWVCaFJxNTNqS1FpQjdRRjlLb2VnNmFUVUx1MVdtX0gzcVBlWXk4d0Z4d2tmTkx0dHFremQ0Q3dCM1ZVcG1RNWFPcHBnX2txeW5XaFJhUC1fSWk1WE1kSWdZdFczQWNaMWRkMnZpenpQR21QQndscVFicFdEZkFaVnhDSFUtcmU0S1V0Mnlhb3hVMDJCZjRyRHAzQmxncXpXbnhlMmdHcW9WTlR2YzVhZFhF?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTRBejZuX3huMnh2Z3BXQ0d6OFYyV01GRDRxQ3EyUHF2NFJlSnFjckVFaVN4WmlBbkY4X3lFaVJHN1hTX3dobkUzakJFaDQ3eWg2YTZlV2tLRGs5NnpKNkFTSU5ZNUxIaGZzY1VuS2ZZQzRFNnRtQmFyZXNtREdKbkt6RTNEZUdNdEFMT2dFaEdqLXJEZHl5MmRDTnhaRTNialhkWlk5YWR6QQ?oc=5"
+    },
+    {
+     "titulo": "Fenómeno El Niño: lluvia inunda calles de Tumbes y alcalde pide equipos de bombeo",
+     "medio": "Crónica Viva",
+     "fecha": "2026-12-18",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWhOU1dkYWh0ajE0bFhtald2QzB0UnhVU1Mxd1NSRjk5VHJqZWY1cE1YekdWMVVhMkRsRFRiT0tqeXNGR3c0R3FuV0VmNllzaVNfMWNJTDlLNm9mTEF5eDdqV0FzQ3dDbjVhTjVrTEJmTGQ0em0wd2xJeERfSm9qWk1kMXRuallveEdHeFlnVQ?oc=5"
     },
     {
      "titulo": "Lluvias inundan calles de Tumbes y dificultan el tránsito vehicular",
@@ -110,22 +158,16 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0FUQ09zYlYzNDdCMDZjSE5Fazd6ZWtick5MZjRsZEhXeFdpaUNyelpvM25ZT0RtdXBuRnpVX0IyeVY0TVZqUlB3ejNTTGNWdkZQUWhqdll2a01Gd0xHN2xKeWdzU0ZEdUlfXzhmdVdQYW14MTFtR3ExX240NkVSU3N2b2RkTmlsREdqSGRUTGt6dlFWbkRCWEw4UWxaSk9RWEFF?oc=5"
     },
     {
-     "titulo": "Intensas lluvias inundan calles en Tumbes, Perú",
-     "medio": "El Comercio",
-     "fecha": "2026-12-18",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTRBejZuX3huMnh2Z3BXQ0d6OFYyV01GRDRxQ3EyUHF2NFJlSnFjckVFaVN4WmlBbkY4X3lFaVJHN1hTX3dobkUzakJFaDQ3eWg2YTZlV2tLRGs5NnpKNkFTSU5ZNUxIaGZzY1VuS2ZZQzRFNnRtQmFyZXNtREdKbkt6RTNEZUdNdEFMT2dFaEdqLXJEZHl5MmRDTnhaRTNialhkWlk5YWR6QQ?oc=5"
+     "titulo": "Tumbes soporta inundaciones por lluvias y más de 400 pobladores siguen aislados en Piura",
+     "medio": "Diario El Tiempo Piura",
+     "fecha": "2026-12-19",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVdqajBtangyNEVCZ2dBUC0zUlR1SkVackRDUHoyRGNxY0t4dnpBVXJRWTB5aEhtZ2pmYWl0UEpzV0M5TXV3V2RIeVFVdFVfZThGTlVrUE1nREVoVUtDeFp1dk9CQWJGVllramYxaVgxS0Zfa1lTc1FDV1RpNE56aFc4a2NYcVEtdnFDX0NqazQ0Q3dTYmxmaUI1MW4zcGU3NG43aHppV2ZqV3d3aUhQRURHM25BVnItb3c?oc=5"
     },
     {
-     "titulo": "Tumbes: torrencial lluvia inunda avenidas,...",
-     "medio": "Panamericana TV",
-     "fecha": "2026-12-18",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDFoUnB3U0hGRVN2ckw4ckI5WndFMVUzTzRMR0FRbHY5ZkE2dFhxUlNzSmhWVGhKWUZsMk1kbFdGZEROd3RNSFhRSENKZWRpSFk4MjB1a2RURzNLLUNqdjdIeFdHZ21tWF9ZUHIzYnNsUjA2R1hqY2lvV1dFcGM0alFiMFRXMTg1Z0FyTkk2UjNtbVRfYnhvdjhEcm9pSHp1b2kxTnM1Q3pscjBhWktFS3RUUnBFUVBIM1ZBN1R1dGNBNWsydy1mYVluRdIB0AFBVV95cUxQN21PRF9yR216TjE5TjRfZFdFU3hjT01ua1BLR2ZRR2JqX3cwWl9SMnNoWlUydlR3am1pWE81U0xNOHNrOVk3bnJFeU12dmdNQUU4U2NZdEloRlJwVFppLWlWdmU2aVg5cHNpNUlrZGo4dnB1cC1mcDVIMG02YTYxS1lYcWhTZHlPOEJSR1dBMmlidDFsUUdjR0VZZ2VwWU4wM1lTRnVQZGFwUnNDTDBuWGtSZm1ZVDdYNWxGVDVlcVlablBNYUlrUjJhQTRLYUhM?oc=5"
-    },
-    {
-     "titulo": "Fenómeno El Niño: lluvia inunda calles de Tumbes y alcalde pide equipos de bombeo",
-     "medio": "Crónica Viva",
-     "fecha": "2026-12-18",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWhOU1dkYWh0ajE0bFhtald2QzB0UnhVU1Mxd1NSRjk5VHJqZWY1cE1YekdWMVVhMkRsRFRiT0tqeXNGR3c0R3FuV0VmNllzaVNfMWNJTDlLNm9mTEF5eDdqV0FzQ3dDbjVhTjVrTEJmTGQ0em0wd2xJeERfSm9qWk1kMXRuallveEdHeFlnVQ?oc=5"
+     "titulo": "Intensa lluvia inunda calles y negocios en Tumbes",
+     "medio": "www.apnoticias.pe",
+     "fecha": "2026-12-19",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVUxDUnkyMnRIeW5hNWdGLVRlOGdwb0N5eGJ5TjNVQ2kzRjl3cTJPdWIwVlBJNzY5cUlUWnc5QnFIY0c0WjB6OFZ1cHFzQjBVRnZDTnlVT2ZCVWt3X3pSYnhlUFJWZlU3azI3V1ZjRXlWdzFjbFVyX3JXQWd0UGdUTFI2b3paVTg5dnFYbm9FR080dw?oc=5"
     }
    ],
    "radar": {
@@ -1350,7 +1392,7 @@
    "id": "n-2026-11-16-piura",
    "origen": "noticias (automático)",
    "fecha": "2026-11-16",
-   "fecha_fin": "2026-12-16",
+   "fecha_fin": "2026-12-19",
    "lugar": "Piura",
    "ubigeo": "200101",
    "distrito": "Piura",
@@ -1916,6 +1958,12 @@
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjZ1ZEhJaXlFQ0RiczJrcExvSXZaN09xUDhMT0JKbHRFRHhZNzNKVjZ6UmVGQjJJZV9RYWZuYUp6S2YxUXA4Q1psN2VqS1ZNMlN3OW5mXzlvOERMTUtWQkhnSXk2Z1p0RVJlMG0xck5Eb3hmclVLNkpMbHZQal9sMGdhbTQzNEI5VnFXa1ZrM3BJckJxLW5kVFIxNTJWa0EwVGYxLVBGTmhTTFpxZ080eVJjUGJKSVhMbmQ4cVJ1S2NUY2ViVVUzN1V1VzhNbkh3QUh3MDhKT3hQdU3SAeABQVVfeXFMTU80ME1fdC1VbHIyMzB2ejBzY1VaanFicUZieGZPRE04MkFpQ0ktdFdleU5uTnhZM1ljM1BIZTFIMDVfaVgxWW84Unloc3AzS1FXZlhLZUloVzZYbW9sZklWbUE0VFEtUVpJQTA5cTJEOXk5cmZsSDZuR1NPSjlTWG1rbU96NTAwbXIzMEcwQUxtNkVGWHRLN0FJVWFiUmE3aGoxamtweUtlSlBIeFpCWnNDcUtwbmRYTnIxdWgySDcxREV2UTF1bWZEZ1VCTG5HekJmQmI1TmJLakZCSW14WUQ?oc=5"
     },
     {
+     "titulo": "Keiko Fujimori anuncia bono para damnificados por lluvias en Piura",
+     "medio": "Gestión",
+     "fecha": "2026-11-28",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOTdySjFOT204SldINUxnVXZ3VnNiTEZXMVpmUTBKYl91V2Fxa0JVdkhDb0QwdFBtYVdWUE1MR3dmSkt2U1hUYi1kUnhRRG02TmV3SUVZamJJTTRSR183aWZBbElDSGtRUU5obXJLc1FwejV1bXVjRFdMZUxFZHEyYjVnM0dKTWY1U3JKdFZGb0o1UGJ3SnIwelJqSGNnMHkxbTN3QndrQTdDaHZV?oc=5"
+    },
+    {
      "titulo": "Piura: adulta mayor murió por emergencia médica debido a que inundaciones impidieron la llegada de una ambulancia",
      "medio": "RPP Noticias",
      "fecha": "2026-11-28",
@@ -1932,12 +1980,6 @@
      "medio": "Diario Correo",
      "fecha": "2026-11-28",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWFRnVkNqcXpkUklLWHVYQVNPYUIwMFJqQU1OSUoyRVAxdFowblNzN1lEOVZfUU9EclMyLW44amJQQUVlMHlIalotUFRlcVlrX01JeXFpT2dNaXZfR3E5RW5uUWZfT2xlVEV6eUhGLUVQWXpTclBRNk9vOWZOUFhIX3ljVDg5WXkzUVBTY294dXR2WS1GRFJTQmVrV0pmME1yU2dmUmdRcXJzNXJta1NV0gHDAUFVX3lxTE9oYjFfZHYxaks4dFJxMjJRMm4yLTFnNnZNN1lORGttbndOa2xqUXM5Rlh3YldtbzFpRkRtSzI5S3dGeWtQSnYwMHpwemIyT2c1U2xacERqOGxQRzM1bTI2V0NqeE1icWZ3XzBlV29BYk5XZnAtS2MwUGlyNThyLWcwdDl5M1NHYXVPQlJuUDJMbEpjY1hTSUZubmNZQ2VJTkJKSzNlSUxlaGN3ZVB0Z0V3RDFVS3QzVktVZ0hfeUtUVlE0UQ?oc=5"
-    },
-    {
-     "titulo": "Keiko Fujimori anuncia bono para damnificados por lluvias en Piura",
-     "medio": "Gestión",
-     "fecha": "2026-11-28",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOTdySjFOT204SldINUxnVXZ3VnNiTEZXMVpmUTBKYl91V2Fxa0JVdkhDb0QwdFBtYVdWUE1MR3dmSkt2U1hUYi1kUnhRRG02TmV3SUVZamJJTTRSR183aWZBbElDSGtRUU5obXJLc1FwejV1bXVjRFdMZUxFZHEyYjVnM0dKTWY1U3JKdFZGb0o1UGJ3SnIwelJqSGNnMHkxbTN3QndrQTdDaHZV?oc=5"
     },
     {
      "titulo": "Piura: padre tuvo emotivo reencuentro con sus hijos en medio de las inundaciones",
@@ -3002,16 +3044,16 @@
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSzI0bFVuVDBpdDRUUURCR3ZEZUFya1F3T1lXS1AxdlVlOUhmaFJrRkUtRExMXzl5bi1CR0VWVzlKeTFFNlc5em5MRUlfRDAzZEtIQ2cxS1ZVZE81LXpKc2ZTMDlpdDgxUTdlcUc3ZVFCcDhFbERJTWVPc28yalphSG5uQWVIajdFeUYxTUU1RlFBVF9ZSHplMV9vWC1EbWpKQUwweWNMZm5LWDhSQWYyS2U2d1RvdGpOZDdpczM1ajF2eXpBLU5KQUZOVXZZakUyWGN6Sw?oc=5"
     },
     {
-     "titulo": "Piura, 11 días de aniegos y desbordes de desagüe: errores en el sistema de alcantarillado se evidencian tras intensas lluvias",
-     "medio": "Infobae",
-     "fecha": "2026-12-09",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQd1B2VFUxZlZrN3A4SXlGc3FsckFyOXJYaDMyTzhIYkhWa0k5YWVQQXFKdWFYX0R5R2dKWFFBbGJYeFZSQXNKRVF3X044ODR3T0UyRzZVWmp2QmQ3QTV4NktXRmVRMWVXMEFsaVFuNG9vZzBfVlZFVGxHc0stWXpJelg1M01oMFN1WS1rZWNwQWV3S3Foc1ZGVnBfZllKc1d3ZmhZNDBOVkpQTFBjNXBWdjFwR25hMFJSM3V6SXg3ZHNvYVNJLWtxRHZYZGN5dThRNnVHZDZsN25OaTlESEdVU00wYnBjMXl5N0FIdFlrX2JCMmlmRVd30gGSAkFVX3lxTFBUMVdzN09VTTF1M2lFTU1uMnFwbXhGeEpHdGZGOHRMSWp0U1VWYW1GVzFjbDYxVkZoQlB6TFlZYkwtaHRKOTJUNk5zNmxKUEdDSXlESHpobjZiTWtfUkJpUndCRENVRWgtLVlJbVJZWU5TcEpTYmd6aDFWREZJOV91VzcxNTgxMklLTmJKX3B6MEhrcmE5Rk0xTHgyOVEwT0lDWTRrd2tYbmd5bE9HeVlFMHJZbVB4NHk3WlRJU0p5N3BoRktpTm9TN0tjWlRYSFNZQXpxekx4VFp4YWhHbXBOQXZkQWU0UzBnZE51c0dadm5IUEtoWHljZlEtdm15WWNndmVqMzRxeW9QNHNwSzZQemc?oc=5"
-    },
-    {
      "titulo": "Piura bajo el agua: de la indignación ciudadana a una gestión pública basada en evidencia (I)",
      "medio": "Norte Sostenible",
      "fecha": "2026-12-09",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalVwQ2lUZUJOTkFOWVpqSE1uQjlENi11RmxuRFMyY0p5aEhYVUVOOUN3OFhKMk5iS2tkVUpBUmpXNlFoMG9hY2tyU0I2d1RNeXZBX1o0R3B3Q2hpdnZvM3lINFEzcXJhUXg3a0pQZEU1Vzk5bzhGSXVZekdEMVhNS0JxcXpkMERJYmE4NUZsbVpDV3F1Sy04OVpfNktRMFIyRFg3Sk4tOW0xRGw2SlpSRTZWSzFVZkVhWWtF?oc=5"
+    },
+    {
+     "titulo": "Piura, 11 días de aniegos y desbordes de desagüe: errores en el sistema de alcantarillado se evidencian tras intensas lluvias",
+     "medio": "Infobae",
+     "fecha": "2026-12-09",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQd1B2VFUxZlZrN3A4SXlGc3FsckFyOXJYaDMyTzhIYkhWa0k5YWVQQXFKdWFYX0R5R2dKWFFBbGJYeFZSQXNKRVF3X044ODR3T0UyRzZVWmp2QmQ3QTV4NktXRmVRMWVXMEFsaVFuNG9vZzBfVlZFVGxHc0stWXpJelg1M01oMFN1WS1rZWNwQWV3S3Foc1ZGVnBfZllKc1d3ZmhZNDBOVkpQTFBjNXBWdjFwR25hMFJSM3V6SXg3ZHNvYVNJLWtxRHZYZGN5dThRNnVHZDZsN25OaTlESEdVU00wYnBjMXl5N0FIdFlrX2JCMmlmRVd30gGSAkFVX3lxTFBUMVdzN09VTTF1M2lFTU1uMnFwbXhGeEpHdGZGOHRMSWp0U1VWYW1GVzFjbDYxVkZoQlB6TFlZYkwtaHRKOTJUNk5zNmxKUEdDSXlESHpobjZiTWtfUkJpUndCRENVRWgtLVlJbVJZWU5TcEpTYmd6aDFWREZJOV91VzcxNTgxMklLTmJKX3B6MEhrcmE5Rk0xTHgyOVEwT0lDWTRrd2tYbmd5bE9HeVlFMHJZbVB4NHk3WlRJU0p5N3BoRktpTm9TN0tjWlRYSFNZQXpxekx4VFp4YWhHbXBOQXZkQWU0UzBnZE51c0dadm5IUEtoWHljZlEtdm15WWNndmVqMzRxeW9QNHNwSzZQemc?oc=5"
     },
     {
      "titulo": "El Niño: Estados Unidos dona kits de higiene a damnificados por inundaciones en Piura",
@@ -3062,6 +3104,12 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV3kyVndBUU1Eakp3SlpOLUt5dVhCY0N4UF9TUndES05hLVlzYm4xcDF4WTRDZ1kwdldEWmlDX2JYcWY1WXkyTWxRY25GUHNzY1hjZ1oxT3lYalNZNFRZRi0zSlhyblZpa0N2TlpGMDhNRG1vY09NZGhDdXpJQUxhbFo1TDRabHRyTFpFWnp3UjNMMS1HYXlEcUMwM1gycFdUVVI1WWFMWDVJV2NkQmhZNlB1eGc3dDUzXzd2c2dOUWc?oc=5"
     },
     {
+     "titulo": "Oso hormiguero aparece en plena zona inundada de Piura: Serfor despliega búsqueda tras alerta de pobladores",
+     "medio": "Infobae",
+     "fecha": "2026-12-10",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObEhTOUVUcEliaURFaXVSOExoQjg5U3ZWMHQ3WjRiS18yM1piTHozVXBLczhNdFJBQWhBODlHb2lGakpySjZwMUxlRnBCYmhuNTM0TWtrcGlQMld4alljZngyOEVxbG14QmxCbHRfZEJmb3lJQUdadlg0cEhpYXlSWU9qdWJwUmFwUmh2V0NIUUc4eXVOMnlaRzdBbVBoTGdjdk9Od2ZoSGJlTGZLdC1ub3dpQjZSZkdGSmhfSTBUODV0bTVLLUxPSXJFY1dEUlVwdG5oZXhDQ0dESW1Fc2E1btIB-wFBVV95cUxPV05VQVlqTXlqWVNKM2pGOTFIT01SUWxTdXp2WDY0VEpHYThCalhlNm5ja05pVGFqSlhKR3pXUG1PNjF1SlZIS2Fxd3EzQ0tzR0did3hUenVSRkY1LU4tMUtKd204dlYtUFlWTm41MUlHakVVcnVQcE50V0xXYnhad2lvY3ctb09EaGlNbEZHU0ZmVVBTMk1QeGs5a1FQU3RMZ25XNF9NUjRXeURXaXUtRGZlV29DTE04UWdLSWR0UDhPQ1dqYnhwTUhjTU5BTktuMGJESzJyV2tCcnQycmdhLXlVMG9iNklqTkNkMVVLSzVGbDBsMEp2eTBIRQ?oc=5"
+    },
+    {
      "titulo": "Piura vuelve a inundarse tras una hora de lluvias intensas: calles y sectores afectados por las precipitaciones",
      "medio": "Infobae",
      "fecha": "2026-12-10",
@@ -3098,34 +3146,22 @@
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcmZRc2pQbmVxY3NiYnl1SkVpYURYNy1MODlJZjVEOTRTRWdiRFQxWmpMbVROZENOSHl5Q2xuaTVVdGVhM0xhT21iQVZCbjBBdElIRWZuQmY5ekZyTkNUVVNXbGhwOHhyYUNET05aajAwemVtWGwwLVdiaHQ2dUV6NWJoN1VpMmVZMTFCMlVDQk9XUkxCdG5zazd4Y3NlZjFUdUVOaXZkSl9UcVFuWlotU3pjWlk5bXZmQkVhak0xWGZTdkJaeks4Mkl5T2VqM3g2VFJhOEUteE5RU2lrUDRiTUcwQVFYaERDS3NUY1pFcm5LeDZkR05Jb9IB_gFBVV95cUxPSVBKUmZFUTFzaHdLN3lFcUZHVnFGSFR4M1dwNWFTdU5aM1FMSDVHNzliMUVlaXRRcExrTTUwUV90V3hLOFlCcUZSRTVoaEN2Y213V2pxZ00tQ2xIUlA4ZkNOWlhIMUEyNVlLLVZLeFBwTDg2OW1ZajE4Zy1yTjR6Vjk0aERTcldFSXZQdE5hVW95Q0Rjbk1FX0JVemZBYzgwVUxfV2VuMVV2bGxQWG5vTXAyRU5JNXEwdkp0WDJmcUZnT2xJQ0swd0h3czFrWUZhSGk4QzQ2ak5BTHUtNVRGRGprb0NXQThhRzRNckV1dUE4UnpsUHVUSUVHX0NTQQ?oc=5"
     },
     {
-     "titulo": "Oso hormiguero aparece en plena zona inundada de Piura: Serfor despliega búsqueda tras alerta de pobladores",
-     "medio": "Infobae",
-     "fecha": "2026-12-10",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObEhTOUVUcEliaURFaXVSOExoQjg5U3ZWMHQ3WjRiS18yM1piTHozVXBLczhNdFJBQWhBODlHb2lGakpySjZwMUxlRnBCYmhuNTM0TWtrcGlQMld4alljZngyOEVxbG14QmxCbHRfZEJmb3lJQUdadlg0cEhpYXlSWU9qdWJwUmFwUmh2V0NIUUc4eXVOMnlaRzdBbVBoTGdjdk9Od2ZoSGJlTGZLdC1ub3dpQjZSZkdGSmhfSTBUODV0bTVLLUxPSXJFY1dEUlVwdG5oZXhDQ0dESW1Fc2E1btIB-wFBVV95cUxPV05VQVlqTXlqWVNKM2pGOTFIT01SUWxTdXp2WDY0VEpHYThCalhlNm5ja05pVGFqSlhKR3pXUG1PNjF1SlZIS2Fxd3EzQ0tzR0did3hUenVSRkY1LU4tMUtKd204dlYtUFlWTm41MUlHakVVcnVQcE50V0xXYnhad2lvY3ctb09EaGlNbEZHU0ZmVVBTMk1QeGs5a1FQU3RMZ25XNF9NUjRXeURXaXUtRGZlV29DTE04UWdLSWR0UDhPQ1dqYnhwTUhjTU5BTktuMGJESzJyV2tCcnQycmdhLXlVMG9iNklqTkNkMVVLSzVGbDBsMEp2eTBIRQ?oc=5"
-    },
-    {
-     "titulo": "¡Las lluvias siguen cobrando vidas en Piura! Huaico deja fallecidos y viviendas inhabitables",
-     "medio": "Perú 21",
-     "fecha": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYi1BTmFWRkUxc0otWHBrUFNhNEVuYXR5SVlnWXg3YzJ3RmM4N3RvV19GeFlVVXJ1SS1sblFYc1BRVnpzRDZOVWV0Vnp2Y1RIQU9mTU0ySGxPZjQzZ0hUR3hHMjcyMWM4RnhpVDZuLVVlWVUzMU1VWlpQTXU0OUxkdlYteWpHTmppRzQwVTU2WUx4aHRrczRYT0JYVmR5d3c?oc=5"
-    },
-    {
      "titulo": "Reportera de TV se quiebra en vivo por graves inundaciones en Piura: “Ha sido la peor lluvia que hemos soportado”",
      "medio": "Infobae",
      "fecha": "2026-12-11",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc0sxZHlOMlRMRHgxcDlkNjN1d25FYTJ6VjRpUEp3c3hjZGx6b3ZQb2ZCaEhvNWVmWUVYZW1CekdSVmhjZ3EyUmRaQUsxY2pkTXA4NTJkRmJ2cFh3U1h3RHgtcW1HTXBWM0YxQWRDYUY1RzNyeVZQaXpRa3FjUzVMWUxwamR2ZzBaNndVUEZ3Z1ZWSGNBcGVWcU9Rc21iWnB3T3BpSEhOT1NDUVlCU281WWl4dXQ0dl9EZUdXZDVKRkVQYUNYSTBNbXlOcE9MSjZ20gHrAUFVX3lxTE03RkxvMS1OV0gtTC1tT3BXV2p2V3UtYzZjRGdXZ21LV1A5Qm8yaVRLNWdHRXZJSkVJUGJOTW9acUt2Yk5XcGc3UFpQVURsMGdvdTFHdDdWR0I5THVtb3AwMXRVMHdHLVR1LTFCMElCTWl4eC1TbDlHVHozY0NubVI5X2ZTRHNuWC1EdVd2YVlkNFJxQk9mWDJtOFJpN1ZqNGRzQng5Wjk2WG5hbGpELUVuRFM5TVc5aF9MR2dPQ1lZUmJZWGI2MG5hV25fZzQyWEQ3eXBtRDlsNzRHZUVtUHM0VTlXb0w4LXRaZzQ?oc=5"
     },
     {
-     "titulo": "Piura: Inundaciones y cortes de agua agravan la emergencia",
-     "medio": "Diario Correo",
-     "fecha": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0YzWlExeDFmQlFxZWlIQzdhX0dpWV9kUWZVVGtsNXVBZlMwOEpOZkNpb3JtRk54QUNzX3huczd6Q3pKd3VrSm5wQ0dKWFlFUC1HX0pvU2czY21CZDlhVnExeVViRG8wYmVqN0VoTmpjSDQ4TmVGeldwcG5wY19SWnNWbXFra0d3SWtTZndsTGF0NFFkNUJvdEFqeFRmSUVCZTl3QUhxUdIBuwFBVV95cUxPVi10QnhidGVWcjNkNGp2emVLR01fLXVEc0h6UGNUZTZBTG02WVR1czY1dW8yalgzZ01oZS1QVlZVV3NudjJGZ18xZlRMbE8yVjRBZ3ZLb096WDJEMkppUEdzVmQycmZqbE01TlpfOXpJcW14bnAwN196ak92YTFqQzR1eFJMSlVoZGZINWRHT3BMaHRaRFpsUGJGUVl4OTIyLThSY0xpamhBSk10TmZVd2lzLWNMancwREFz?oc=5"
-    },
-    {
      "titulo": "Piura: intensas lluvias inundan calles y dejan viviendas bajo el agua en diversas urbanizaciones",
      "medio": "RPP Noticias",
      "fecha": "2026-12-11",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY2lubjFXSDRQZUxSSHZZR2pVd3g2aDdfUzl5V0JncFBqVVcyLXpYT0RQZmZFQXk2d183bWYxN19TUWpWb2hzQWhOYWNCTEtRS1p2Q0lJUjdiWl93Q3k4UEFMbEtnaUY0elZzbjEyazhJQ0tYc21ta1N0WFJVd2tCV2Y0bXZvQ1R5YUw3Qi1TNmM2TVpRLWNTMUpkTjZ6U2Y2bVN5VUhSXzA1T3FGSTltdUZSLWNtQ0VLOGhPNUkwSlJJVkh3OWVpTHRfZ1ZBNkhRRTBR?oc=5"
+    },
+    {
+     "titulo": "Piura: Inundaciones y cortes de agua agravan la emergencia",
+     "medio": "Diario Correo",
+     "fecha": "2026-12-11",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ0YzWlExeDFmQlFxZWlIQzdhX0dpWV9kUWZVVGtsNXVBZlMwOEpOZkNpb3JtRk54QUNzX3huczd6Q3pKd3VrSm5wQ0dKWFlFUC1HX0pvU2czY21CZDlhVnExeVViRG8wYmVqN0VoTmpjSDQ4TmVGeldwcG5wY19SWnNWbXFra0d3SWtTZndsTGF0NFFkNUJvdEFqeFRmSUVCZTl3QUhxUdIBuwFBVV95cUxPVi10QnhidGVWcjNkNGp2emVLR01fLXVEc0h6UGNUZTZBTG02WVR1czY1dW8yalgzZ01oZS1QVlZVV3NudjJGZ18xZlRMbE8yVjRBZ3ZLb096WDJEMkppUEdzVmQycmZqbE01TlpfOXpJcW14bnAwN196ak92YTFqQzR1eFJMSlVoZGZINWRHT3BMaHRaRFpsUGJGUVl4OTIyLThSY0xpamhBSk10TmZVd2lzLWNMancwREFz?oc=5"
     },
     {
      "titulo": "Piura: Ejército despliega equipos de rescate tras huaico que afectó al caserío Pampa Verde",
@@ -3140,16 +3176,16 @@
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR0tHWnp1a0pxV05sTW9ZUTZKV1dnUFdHdzNOS3FMNnNQaEZzdVJGOXZWV25mN0FuNXp3d05saHFkQUF5eFlmdG1IQVhuem5zUVB2T3lnOWs1NlU3NWV5b1dfNVU4U1FzR19md3BUTmVyMW9yejdHSjZIWFd0WVI1ZGlMa21UcHo5YXBNTFNfa2N5UGpZQi0wVXBDNUxaNWdDQ2pFYVJHWWpvZFVjWHY4VUNvMlZYdVBTbVkxVXN6RUpNWFpkZFE?oc=5"
     },
     {
+     "titulo": "¡Las lluvias siguen cobrando vidas en Piura! Huaico deja fallecidos y viviendas inhabitables",
+     "medio": "Perú 21",
+     "fecha": "2026-12-11",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYi1BTmFWRkUxc0otWHBrUFNhNEVuYXR5SVlnWXg3YzJ3RmM4N3RvV19GeFlVVXJ1SS1sblFYc1BRVnpzRDZOVWV0Vnp2Y1RIQU9mTU0ySGxPZjQzZ0hUR3hHMjcyMWM4RnhpVDZuLVVlWVUzMU1VWlpQTXU0OUxkdlYteWpHTmppRzQwVTU2WUx4aHRrczRYT0JYVmR5d3c?oc=5"
+    },
+    {
      "titulo": "Piura: más de 30 sectores inundados por intensa lluvia",
      "medio": "América TV",
      "fecha": "2026-12-11",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXlVb3VIZVlaVGZlbDZqWi13c0x2Z1FSZ0tiQll1MGlpSVJLd3ZVa3FjczhjR052UVZySU9OSG01eDg5X1BkZ1JMckE5cW9YZGF2cXNQbnFzQW1vdUVMaVB0RldNQnhQVzFPbGU4XzJuR25lRno5Z3RnSmtXc2k5NzNlWi1tMWdLWFF1dXQ3UzR0TURienpDWW9rcktyUk9sMjIzajV3UDZXd9IBrwFBVV95cUxOSjF0aXJuWEVXNXc5ZFN0ZjFoUWFsazVRTDNPWTF5d25GcTdCY2lFN3BMRlZ5dWI0RHc3UTBIUFJoUmZNanVxcjVQdXotVkFQa1YwUkt4YUxrdE5hLWFKVXdqTUtYLU1tb3gwcElwNlRkcGdXVGdoQ3JsMzBReGx5UDE3SVR6X29vcTJYMkllN1lKVGoxaHlaWHROX211ZnZFcnNBdHI5V2JQbTJwdlRB?oc=5"
-    },
-    {
-     "titulo": "“Te debes a tus paisanos”, el reclamo de Karla Schaefer al gobernador de Piura por las inundaciones y el uso de 25 mil millones de soles en reconstrucción",
-     "medio": "Infobae",
-     "fecha": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMjJObWd5blVYbGktY1hsV2hXbHBpY2dQbWFTN3REZkJmWUJKUjV6M2JGSkVycXN3b0dkTGhGYnl1WjNLV0RvRm4wM3UyUXpIN3FVd0dmenlQWEFITThrT2VWNlhRVklSRTNpakZMZkJndU9NSUcxSExTeG1wSUtnci03MXlNcmN0eWtVX0ZQWUpnSllaY2hxY21yUGV0NXRRbzQ0bk81bU5Qc2FKQmgyUjVyZDduaE02c2g0OVRCSjRfRE1jU1hKRHBQbElRdVRBVG8zSm9ESEw0QUVGbnE2YnN2UVU1LUxCQlFPRjFKM0RDSjBRbzk4NUw3MU51LXdzakdhSHFBQnhTYzRrVW44bkdmQ1lCa2RWZEtuLdIBtwJBVV95cUxOcW4tbWpwTVVIODEyV2M5LVVjZ0t6QnlPaTZGcWdFc1JKMnByRnJPY0x6ZzZvcU55c0pBb2Z3VVpMTkg1ZjhoS1NnMWdRU2RQc2tmQWduRDNCTHJBaVFMMldwYzdaRjd3dDRnV3F1WkRSUmhxeHdDSjAtVGdOcVJET29XRHdJUWRlMTB6M1RSajVOSEs0VG1GUDVFdHd1d3FLc0x5WEJET1FqSGpzVW5jY3ZJZndBeElMY3ktWnB3NjlyM3picW1Rc3NFU0hZdWVjQkZJVTZvZFdwMEk5cWNFaGZvZ09MMmlMTm5MTS1GQzl5SU1sRHJHTDdTT1djTGRwWDZybE9CczlTQVA1WWNDd3Q1b2RYendjazI3Tzl2V19fdHdqYllNUERHUzRoVXc2eEJYVVVWRQ?oc=5"
     },
     {
      "titulo": "Piura vuelve a inundarse: motobombas quedaron inoperativas tras quedar cubiertas por agua empozada",
@@ -3158,10 +3194,16 @@
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaDFfWVEyTWF0b215MjM1QVdGcDBoc19jU3U1cmx6MDd5OHNmLWp4d3Fpbk5XTXR2MUlQOUJFZFJWcVluVFo0Mkcyc3BGZlBiczJLWmdwZE9ocXNUMnh5STVRSS1ianlKLVZNS25OZzFXREc0T01iRzgzUHdnWmR0QmNENUdqWkJnZUZOcHZlaXhDT05yMDM4MndoZ19Kd1pjdUZIdEJlMHRiUFBHODZxbXZ0V0F5dlhCZjVWb1B2S3BDVDFsbXc0b3FFVzhQV1ZoNmFsbUIzckktV2luUmpuVNIB5gFBVV95cUxPdnhzZXZlQTFMM3RMaFNSd0lhNGgyV3BVcS1HTVAtb2RNU01fYjJWdjVKVktocDRSakVsaE9UOTcyUVNBcmh2cWgwaWVSd2x3MVJ2TGlfMjExQ3V5WjZvcy1ncE5IejM5QU5WYmVNbklrU1BtVlB5NjZ4OXJKNkdUS3UyZ0pQY0dqUlkzcnM5MG5KNHdYV3A5OUMtVnlHeDB2Rm9EUE9ZcnRzNkVlYlJid09JY25HZWtjVjR3a2U4UXBxUXVoQTRjUDUtMExsblJZMDFaVG9KNHo0RXJPcWgtMDktYm9tdw?oc=5"
     },
     {
-     "titulo": "Karla Schaefer propone crear una autoridad autónoma para enfrentar inundaciones en Piura",
+     "titulo": "“Te debes a tus paisanos”, el reclamo de Karla Schaefer al gobernador de Piura por las inundaciones y el uso de 25 mil millones de soles en reconstrucción",
      "medio": "Infobae",
      "fecha": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMng2NERUNVM5c3hXTlI5ck9ZVmY0WDJHRmlLb0YzY2Q2TEd6eUtPdWQxZmJ4b0NqcG1sSVN0WjVMOTFGd1ktUW9fclZBMUxZUjZKcUUtNnFfMjE3ZUkxYjFkWEZPNVpRNTFmSktWS1VCLW1EaEsybldiOFQyN0xiejFGbkNtZzFuWnc5YmxOUnJKaFVsVWdxNElMME9LaWtmRGxpeWJBR0tMOWZoanhfaS1mTzFIbXdrbGo5bTIwYzBWVXRpY0FJUFhIdjVIdjlYZ3lB?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMjJObWd5blVYbGktY1hsV2hXbHBpY2dQbWFTN3REZkJmWUJKUjV6M2JGSkVycXN3b0dkTGhGYnl1WjNLV0RvRm4wM3UyUXpIN3FVd0dmenlQWEFITThrT2VWNlhRVklSRTNpakZMZkJndU9NSUcxSExTeG1wSUtnci03MXlNcmN0eWtVX0ZQWUpnSllaY2hxY21yUGV0NXRRbzQ0bk81bU5Qc2FKQmgyUjVyZDduaE02c2g0OVRCSjRfRE1jU1hKRHBQbElRdVRBVG8zSm9ESEw0QUVGbnE2YnN2UVU1LUxCQlFPRjFKM0RDSjBRbzk4NUw3MU51LXdzakdhSHFBQnhTYzRrVW44bkdmQ1lCa2RWZEtuLdIBtwJBVV95cUxOcW4tbWpwTVVIODEyV2M5LVVjZ0t6QnlPaTZGcWdFc1JKMnByRnJPY0x6ZzZvcU55c0pBb2Z3VVpMTkg1ZjhoS1NnMWdRU2RQc2tmQWduRDNCTHJBaVFMMldwYzdaRjd3dDRnV3F1WkRSUmhxeHdDSjAtVGdOcVJET29XRHdJUWRlMTB6M1RSajVOSEs0VG1GUDVFdHd1d3FLc0x5WEJET1FqSGpzVW5jY3ZJZndBeElMY3ktWnB3NjlyM3picW1Rc3NFU0hZdWVjQkZJVTZvZFdwMEk5cWNFaGZvZ09MMmlMTm5MTS1GQzl5SU1sRHJHTDdTT1djTGRwWDZybE9CczlTQVA1WWNDd3Q1b2RYendjazI3Tzl2V19fdHdqYllNUERHUzRoVXc2eEJYVVVWRQ?oc=5"
+    },
+    {
+     "titulo": "Lluvias extremas en Piura dejan viviendas inundadas tras registrar 150,4 litros por metro cuadrado",
+     "medio": "Norte Sostenible",
+     "fecha": "2026-12-11",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xbEFVN19ZZ3NNN05fallQU3FCWWJ1UTZIS0dDRnNRS2o4S04xOHBSU3FNbm9NVjlhVC1zQ0xQVG9fR21TX3pMdkNhXzhVWlQxaDJxQ2ZscmdSaXdQV2lUdU83QXo4cldyS2t2Q1lYWDBoMTVhRVEyYmI0SjdtNTA?oc=5"
     },
     {
      "titulo": "Inundaciones en Perú: habitantes de Piura denuncian abandono estatal",
@@ -3188,10 +3230,16 @@
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMlBCRTlVejJYLXRYR0k3RnI2R3p1RUZobmUxZ2cxU01wMDR1WGRGQnRVZkJWcVdxU2RmSkFZcTJybWVEN0xnQ1VXSEhJNmM3c0pQUlVNRzNXRjIwdmwwa3NJQmo5RU1rajVhcmdnMlYzTjJQUzdwWFhlNXdFZlE5eGRXZlAyWk9xUGFicmdiLTk3S0pZaVdSemZuR0JrYV9xUHdhZF9DV0xOUDFVVUpLMS16MWZXczg0QXlhNkpwLU0?oc=5"
     },
     {
-     "titulo": "Lluvias en Piura: Ministro Vinelli llegó a la región con maquinarias y motobombas para evacuar el agua que dejó zonas bajo dos metros de inundación",
+     "titulo": "Karla Schaefer propone crear una autoridad autónoma para enfrentar inundaciones en Piura",
      "medio": "Infobae",
      "fecha": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcVZHNUFBZHhKZ3lFN1I2UVQxT0NqRGJ6OE5DT3pVQkx5UThNejlEdWVreHZINWpGczlDN2JQWnpPVDM3WnhGZEpDdjEwcmZtSG43VDRLcnhLVlk3STdrUHZoN01sbXRRdTJoRkFKREhkLW5heV8taDl1X1M5YVNfdHZWN0dfV2dPZHhsMWxpOVlfWE9LX1pDaTVVbm0xNllHSmY1bWJfcjBNQXlVSENOZGxQRkcxUEVMZnhSOFVVblVMUWhTLVljR1MwcENmMXZVUm5tZHJMdW82djg0ZmprUEVyX2g3RC05NTRKQWpFRFVESkRtVlltVzF5UmdZY2xBNE04MFVzLXlEd2tBRm0tSmZoX0dMZ9IBsAJBVV95cUxNeVRLNm82b0ZHLVlMS0hYcnY0Q21veExTLVplVGN6VGVxT3U2dzA5T3NHMHAzc0V4TEQtTWQySTMtUEtpMXJ0S1Qxc1FjMFJFekRMRlRpUk1xZlpkR1locUtQWUM1YzI3SHBlck1iVUJOU1dDWEtTUWRuVEpzSll5dnZQMWh6UW4ySl9UeHRQcmhpS01nYUt5VHdaQ2xZNkgwOVhmY0w2d2l5dy1wYlhZbFJMc0ZLR1VOd1RCZjZZb2xYMlhIblRlM0M0bG9ZelZmaFBmVkVid2lIUHA0RFdPeUh1ZUprREF3cUQxOURWMkljaXFRMGt6eDhBalBTN2xCTkJVVEVlOW8wUGdlaDhzQktfempFc0JNdEVvSG1DeFhOYl85UGlnYkZIeFFtS20w?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMng2NERUNVM5c3hXTlI5ck9ZVmY0WDJHRmlLb0YzY2Q2TEd6eUtPdWQxZmJ4b0NqcG1sSVN0WjVMOTFGd1ktUW9fclZBMUxZUjZKcUUtNnFfMjE3ZUkxYjFkWEZPNVpRNTFmSktWS1VCLW1EaEsybldiOFQyN0xiejFGbkNtZzFuWnc5YmxOUnJKaFVsVWdxNElMME9LaWtmRGxpeWJBR0tMOWZoanhfaS1mTzFIbXdrbGo5bTIwYzBWVXRpY0FJUFhIdjVIdjlYZ3lB?oc=5"
+    },
+    {
+     "titulo": "Lluvias e inundaciones afectan Piura y causan conmoción durante reporte en vivo de América Noticias",
+     "medio": "Infobae",
+     "fecha": "2026-12-11",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYnczeU1WOWNDY0dLQXIzQ2lNc2NBQVFjSmdma1I0bDc3M05FT3FYRGwwbTdjNU9MQ3VvX2tVWmhNTWNHZ1Y1Q0pUVTlpNlFrbGdEc19GR1FxYXZGcnFfaENwdTl6RTBKTlJEaW5HNmk0Y3pqTVJENmJBYV9UUENHM3o1djJlU0xjQzhXR3BTUUt1YU5URlF3S3J6YnpuSUR2YjFGcU5USFpOVWRPVk9JNm45RGF6NDkzV2ZjNWJRbnpCVzlSZ0VpSHlqN3M3UUh0c0VtQXhYaU95RHRp?oc=5"
     },
     {
      "titulo": "Piura soporta una de las tormentas más intensas y deja viviendas inundadas",
@@ -3210,12 +3258,6 @@
      "medio": "Exitosa Noticias",
      "fecha": "2026-12-11",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVlhiQ3lrNEhDdmh0bUd1S3ltaVg5RXhvTkxOdXpuUktsRlp3Q1VHSmVHVzh5bUZpd1h0Sk9xYllfSndXbV81b1lfYnlPTUpoX0ZMaHR1bldaV1dzZWw0aUUtNURzZnFDOFBfMGlVcGdsSzR0UlZVM2FmM3RHcWtuTlhsbUs2Y0xkRG9UZTA4VDJpSUlmallxVnRSaDRTWS1rY3JaTzJTUmVUS29VREJYSmdHLXhLMnl4TGc?oc=5"
-    },
-    {
-     "titulo": "Lluvias e inundaciones afectan Piura y causan conmoción durante reporte en vivo de América Noticias",
-     "medio": "Infobae",
-     "fecha": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYnczeU1WOWNDY0dLQXIzQ2lNc2NBQVFjSmdma1I0bDc3M05FT3FYRGwwbTdjNU9MQ3VvX2tVWmhNTWNHZ1Y1Q0pUVTlpNlFrbGdEc19GR1FxYXZGcnFfaENwdTl6RTBKTlJEaW5HNmk0Y3pqTVJENmJBYV9UUENHM3o1djJlU0xjQzhXR3BTUUt1YU5URlF3S3J6YnpuSUR2YjFGcU5USFpOVWRPVk9JNm45RGF6NDkzV2ZjNWJRbnpCVzlSZ0VpSHlqN3M3UUh0c0VtQXhYaU95RHRp?oc=5"
     },
     {
      "titulo": "Piura amanece bajo el agua tras una noche de lluvias torrenciales: inundaciones alcanzan los dos metros y familias abandonan sus viviendas",
@@ -3242,16 +3284,16 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYk1ra3Q4bzVaNTlHSDRuM0xjMy1nVmdTRU1DYVZzQ05sZFRhd3pCei1ucERwTU1HMHVsTFhiaU1KWUU1Tm9iSktsTkdrOGtRNmUtbi1FRXpDdmloLXV3Z3AtZk5iTWtLbThDMkdMT0FlanoyNHVDY3hyeDhMTS1DSnM0TUJfb3JhZFQ1TkFlRGk2MTBnMGZjT0hOeklPWllXb1REX25LWGdkZjg?oc=5"
     },
     {
-     "titulo": "Lluvias extremas en Piura dejan viviendas inundadas tras registrar 150,4 litros por metro cuadrado",
-     "medio": "Norte Sostenible",
-     "fecha": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xbEFVN19ZZ3NNN05fallQU3FCWWJ1UTZIS0dDRnNRS2o4S04xOHBSU3FNbm9NVjlhVC1zQ0xQVG9fR21TX3pMdkNhXzhVWlQxaDJxQ2ZscmdSaXdQV2lUdU83QXo4cldyS2t2Q1lYWDBoMTVhRVEyYmI0SjdtNTA?oc=5"
-    },
-    {
      "titulo": "Lluvias extremas en Piura acumularon 142.8 mm en 24 horas y provocaron desbordes e inundaciones",
      "medio": "La República",
      "fecha": "2026-12-11",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRlQzVjU1cm5EeTJqaDdBV3hVR2FDX2NmRzhuQmFxUnBNSzYtWmRKemNyZE5MMWhjSnE1YW1qU3hzSEh4YlBLNjg1YUhfZ3FfRFZKdVQtVHZaVWNvNzlSUzdCb25JYzRXYjZJbF9QRlh3VUtuejh5clpaTHZpUDdyX3NOcjhwQjRfRTJPb1Ftd2UwWUFxX0liTElwaTFGb3l1TktUem5uTFMzUklFUFdCLUd1ZjQzbEZBdFd6UlFNZGYxTWp3QWVTaURpSXR4ZlpLckJ5Y3BMZ2EzdmJ20gHiAUFVX3lxTFA5MjAzdUcwUFVtN25zaVJNS21wUW5hdDNtdnpUeWZjVXhFVlItSWgxMXRQTWpqZF9ESjNtU2dxcktCYmhiVWxYbjYzbnJIUmtORWtVZTFVcTJCVTBMbERRLUJYMHJDWWkwSDZmUDVaa2hQMkdycXVSenIteF9DT0JrR2NpdWRxbHlQb2VEOUtHY1ZKQXZSYzExTk9fdF8yeGtYVXYxS0Izc2ZfbWZvelBKSnk3VjZHWjlNbVV3aUpNaHo2LWppNG9tSWh5Ukk0RE15alVRSlZ4cFdCUE45OEZJcGc?oc=5"
+    },
+    {
+     "titulo": "Lluvias en Piura: Ministro Vinelli llegó a la región con maquinarias y motobombas para evacuar el agua que dejó zonas bajo dos metros de inundación",
+     "medio": "Infobae",
+     "fecha": "2026-12-11",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcVZHNUFBZHhKZ3lFN1I2UVQxT0NqRGJ6OE5DT3pVQkx5UThNejlEdWVreHZINWpGczlDN2JQWnpPVDM3WnhGZEpDdjEwcmZtSG43VDRLcnhLVlk3STdrUHZoN01sbXRRdTJoRkFKREhkLW5heV8taDl1X1M5YVNfdHZWN0dfV2dPZHhsMWxpOVlfWE9LX1pDaTVVbm0xNllHSmY1bWJfcjBNQXlVSENOZGxQRkcxUEVMZnhSOFVVblVMUWhTLVljR1MwcENmMXZVUm5tZHJMdW82djg0ZmprUEVyX2g3RC05NTRKQWpFRFVESkRtVlltVzF5UmdZY2xBNE04MFVzLXlEd2tBRm0tSmZoX0dMZ9IBsAJBVV95cUxNeVRLNm82b0ZHLVlMS0hYcnY0Q21veExTLVplVGN6VGVxT3U2dzA5T3NHMHAzc0V4TEQtTWQySTMtUEtpMXJ0S1Qxc1FjMFJFekRMRlRpUk1xZlpkR1locUtQWUM1YzI3SHBlck1iVUJOU1dDWEtTUWRuVEpzSll5dnZQMWh6UW4ySl9UeHRQcmhpS01nYUt5VHdaQ2xZNkgwOVhmY0w2d2l5dy1wYlhZbFJMc0ZLR1VOd1RCZjZZb2xYMlhIblRlM0M0bG9ZelZmaFBmVkVid2lIUHA0RFdPeUh1ZUprREF3cUQxOURWMkljaXFRMGt6eDhBalBTN2xCTkJVVEVlOW8wUGdlaDhzQktfempFc0JNdEVvSG1DeFhOYl85UGlnYkZIeFFtS20w?oc=5"
     },
     {
      "titulo": "Piura: brigadas continúan los trabajos para retirar el agua de las zonas inundadas",
@@ -3384,6 +3426,18 @@
      "medio": "Infobae",
      "fecha": "2026-12-16",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc0VhWWtqc0JTaTdHVVZEZ3JZcWllcXFaaGJPSWR3M0xQTWlvc242alNNNmluUGx1SVdDRnZnZkZfWFZPV1FpRXBTcFZGbHlBZUNjQ295MHlzVHhmT2NPTGpkWmEwLXVpaS1sZTBoZ0k3eGxBazVCd0Q3R0U5aHE0Q2Vxa2Y5ampPd0o2a2Zla21aajBpNWdTeU9tbVE2MEhYVFZ3NHg2QVlpZXFJbWow?oc=5"
+    },
+    {
+     "titulo": "Tumbes soporta inundaciones por lluvias y más de 400 pobladores siguen aislados en Piura",
+     "medio": "Diario El Tiempo Piura",
+     "fecha": "2026-12-19",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQVdqajBtangyNEVCZ2dBUC0zUlR1SkVackRDUHoyRGNxY0t4dnpBVXJRWTB5aEhtZ2pmYWl0UEpzV0M5TXV3V2RIeVFVdFVfZThGTlVrUE1nREVoVUtDeFp1dk9CQWJGVllramYxaVgxS0Zfa1lTc1FDV1RpNE56aFc4a2NYcVEtdnFDX0NqazQ0Q3dTYmxmaUI1MW4zcGU3NG43aHppV2ZqV3d3aUhQRURHM25BVnItb3c?oc=5"
+    },
+    {
+     "titulo": "Piura amanece con calles inundadas tras lluvia de 32.6 milímetros",
+     "medio": "tvperu.gob.pe",
+     "fecha": "2026-12-19",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTVCdDJEYTJveVpydUtGM3Z4UU5hYzJRWVJldnVadmZaLS1OM096SkR2OVo3MzlUV05ISkNSWUNkQ3FWVWI4T2xCMEdHN1lGV3JIMUJnLTBYaGRPTHlHa1hzWXpSYXA2aUhqX1EwWjdibVVyZHFzMzhrOGNNczN2T3FVSlJVbTFmaWZUdW9FYXJnS2NEVklOTzF1RE5CUllydTZiUHN2b1NDZXBFMEtz?oc=5"
     }
    ],
    "radar": {
