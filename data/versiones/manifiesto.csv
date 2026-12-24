@@ -134,3 +134,7 @@ fecha,etiqueta,archivo,bytes,sha256,cambio
 2026-12-21T17:23-05:00,impacto,iapn-inei/dashboard/data/descargas/exposicion_distritos.csv,32444,5595fbc70b704fbdfcd1cca93e5cc418b30bb88f593e76d5e720add4ba3c98aa,modificado
 2026-12-21T17:24-05:00,panel,iapn-inei/dashboard/data/descargas/panel_distritos.csv,66800,505b47b42fdb0129e662cc559dc912682f82b77b30c83003fe939675def1b97c,igual
 2026-12-21T17:24-05:00,panel,iapn-inei/dashboard/data/panel_distritos.json,110822,9e6c70f622837b2a518b4b2be071207fd4db1e88ce708a1271f9e7a6f2c52c04,modificado
+2026-12-24T15:21-05:00,impacto,iapn-inei/dashboard/data/inundacion.json,3442322,58ae91778d551aa5af068e7fd8ac1fce9022ee9ceb3299423c9460f6a5abafec,modificado
+2026-12-24T15:21-05:00,impacto,iapn-inei/dashboard/data/descargas/exposicion_distritos.csv,32443,bfcf2b2e4918e93104a53a733baee7b2abcc97ea623a8c87b8e2e8b497ab20d7,modificado
+2026-12-24T15:21-05:00,panel,iapn-inei/dashboard/data/descargas/panel_distritos.csv,66800,505b47b42fdb0129e662cc559dc912682f82b77b30c83003fe939675def1b97c,igual
+2026-12-24T15:21-05:00,panel,iapn-inei/dashboard/data/panel_distritos.json,110822,2fbdafc3254e136e12e117e6fbf2ac87570736d446c192e30c393aa3ee394f59,modificado
