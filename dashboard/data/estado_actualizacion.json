@@ -6,9 +6,11 @@
   "ultima_corrida_ok": "2026-11-04T15:20-05:00"
  },
  "diario": {
-  "ultima_corrida": "2026-12-27T13:34-05:00",
-  "ok": true,
-  "fallidos": [],
+  "ultima_corrida": "2026-12-28T18:35-05:00",
+  "ok": false,
+  "fallidos": [
+   "aviso_lluvia.py"
+  ],
   "ultima_corrida_ok": "2026-12-27T13:34-05:00"
  },
  "inundacion": {
